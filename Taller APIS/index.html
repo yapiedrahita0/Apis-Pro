@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Taller APIs PRO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>Taller APIs PRO</h2>
+    <div>
+        <button class="nav-btn active" data-section="galeria">Galería</button>
+        <button class="nav-btn" data-section="clima">Clima</button>
+        <button class="nav-btn" data-section="pokemon">Pokémon</button>
+        <button id="btnExportar">💾 Exportar</button>
+    </div>
+</nav>
+
+<section id="galeria" class="section active">
+    <h1>Galería</h1>
+    <input type="number" id="albumInput" placeholder="ID Álbum 1-100">
+    <button onclick="cargarGaleria()">Cargar</button>
+    <div id="galeriaGrid" class="grid"></div>
+</section>
+
+<section id="clima" class="section">
+    <h1>Clima</h1>
+    <input type="text" id="ciudadInput" placeholder="Ej: Medellin,CO">
+    <button onclick="buscarClima()">Buscar</button>
+    <div id="climaCard"></div>
+</section>
+
+<section id="pokemon" class="section">
+    <h1>Pokédex</h1>
+    <input type="text" id="pokemonInput" placeholder="Ej: pikachu o 25">
+    <button onclick="buscarPokemon()">Buscar</button>
+    <div id="pokemonCard"></div>
+</section>
+
+
+<script src="galeria.js"></script>
+<script src="clima.js"></script>
+<script src="main.js"></script>
+<script src="pokemon.js"></script>
+
+</body>
+</html>

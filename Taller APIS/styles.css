@@ -1,0 +1,45 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#0f172a;
+    color:white;
+}
+
+.navbar{
+    background:#1e293b;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-btn{
+    margin:0 5px;
+    padding:8px 15px;
+    border:none;
+    cursor:pointer;
+    border-radius:20px;
+}
+
+.section{
+    display:none;
+    padding:40px;
+}
+
+.section.active{
+    display:block;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
